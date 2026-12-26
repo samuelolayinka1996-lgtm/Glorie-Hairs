@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gloré Hairs | Where Beauty Meets Quality</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* GENERAL STYLING */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #292323;
+            background: #fffaf5;
+        }
+
+        /* NAVIGATION */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #fffaf5;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            color: #241b1b;
+        }
+
+        .logo span {
+            color: #b58a55;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #b58a55;
+        }
+
+        .nav-btn, .main-btn {
+            background: #b58a55;
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .nav-btn:hover, .main-btn:hover {
+            background: #241b1b;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            padding: 80px 8%;
+            background:
+                linear-gradient(90deg,
+                rgba(20,15,15,0.8),
+                rgba(20,15,15,0.15)),
+                url("https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1600")
+                center/cover no-repeat;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 550px;
+        }
+
+        .subtitle {
+            color: #b58a55;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        /* COLLECTIONS */
+        .collections {
+            padding: 90px 8%;
+            text-align: center;
+        }
+
+        .collections h2,
+        .about h2,
+        .contact h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 40px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .product {
+            background: white;
+            padding-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .product img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+
+        .product h3 {
+            margin: 20px 0 8px;
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+        }
+
+        .product p {
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 18px;
+        }
+
+        .product a {
+            color: #b58a55;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* ABOUT */
+        .about {
+            padding: 100px 12%;
+            text-align: center;
+            background: #f1e7dc;
+        }
+
+        .about p:not(.subtitle) {
+            max-width: 650px;
+            margin: 0 auto 30px;
+            line-height: 1.9;
+        }
+
+        /* CONTACT */
+        .contact {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .contact p {
+            margin-bottom: 25px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #211919;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer h2 {
+            font-family: 'Playfair Display', serif;
+            color: #c49a68;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            font-size: 13px;
+            margin-top: 10px;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                min-height: 500px;
+                background-position: center;
+            }
+
+            .hero h2 {
+                font-size: 38px;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .collections h2,
+            .about h2,
+            .contact h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">Gloré <span>Hairs</span></h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#collections" class="nav-btn">Shop Now</a>
+
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="subtitle">ELEVATE YOUR BEAUTY</p>
+
+            <h2>Luxury Hair.<br>Unmatched Confidence.</h2>
+
+            <p>
+                Discover beautiful, premium-quality human hair
+                designed to give you confidence and elegance
+                in every look.
+            </p>
+
+            <a href="#collections" class="main-btn">
+                Explore Collection
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section class="collections" id="collections">
+
+        <p class="subtitle">OUR COLLECTION</p>
+
+        <h2>Find Your Perfect Look</h2>
+
+        <div class="product-grid">
+
+            <div class="product">
+
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600"
+                     alt="Luxury hair">
+
+                <h3>Luxury Straight</h3>
+
+                <p>Elegant. Smooth. Timeless.</p>
+
+                <a href="#contact">Enquire Now</a>
+
+            </div>
+
+            <div class="product">
+
+                <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=600"
+                     alt="Beautiful hairstyle">
+
+                <h3>Body Wave</h3>
+
+                <p>Soft waves, effortless beauty.</p>
+
+                <a href="#contact">Enquire Now</a>
+
+            </div>
+
+            <div class="product">
+
+                <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600"
+                     alt="Hair collection">
+
+                <h3>Curly Collection</h3>
+
+                <p>Full volume. Beautiful texture.</p>
+
+                <a href="#contact">Enquire Now</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="about" id="about">
+
+        <p class="subtitle">THE GLORÉ EXPERIENCE</p>
+
+        <h2>Beauty Begins With Quality</h2>
+
+        <p>
+            At Gloré Hairs, we believe every woman deserves
+            to look and feel beautiful. We provide quality
+            hair products that combine elegance, durability
+            and affordability.
+        </p>
+
+        <a href="#contact" class="main-btn">
+            Discover More
+        </a>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <p class="subtitle">LET'S CONNECT</p>
+
+        <h2>Your Dream Hair Awaits</h2>
+
+        <p>
+            Ready to upgrade your look?
+            Get in touch with us today.
+        </p>
+
+        <a href="https://wa.me/2349152529710" class="main-btn">
+            Chat With Us on WhatsApp
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Gloré Hairs</h2>
+
+        <p>Where Beauty Meets Quality.</p>
+
+        <p>© 2026 Gloré Hairs. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
